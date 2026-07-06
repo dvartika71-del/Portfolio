@@ -1,46 +1,68 @@
-import myimg from "../assets/Image/image2.png"
+import myimg from "../assets/Image/image2.png";
 
 function Hero() {
   return (
     <>
-      <section className="container py-5">
-        <div className="row align-items-center">
-          
-          {/* Left Side */}
-          <div className="col-lg-6">
-            <h5 className="text-primary fw-bold">HELLO, I'M</h5>
+      <section
+        className="container-fluid py-5"
+        id="home"
+        style={{ background: "#f8f9fa" }}
+      >
+        <div className="container">
+          <div className="row align-items-center">
 
-            <h1 className="display-2 fw-bold">
-              Vartika Dwivedi
-            </h1>
+            {/* Left Section */}
+            <div className="col-lg-6 text-center text-lg-start">
 
-            <h2 className="text-secondary">
-              Full Stack Web Developer
-            </h2>
+              <h5 className="text-primary fw-bold mb-3">
+                👋 Hello, I'm
+              </h5>
 
-            <p className="lead mt-4">
-              I design and develop modern, responsive and user-friendly web
-              applications using the latest web technologies.
-            </p>
+              <h1 className="display-3 fw-bold">
+                Vartika <span className="text-primary">Dwivedi</span>
+              </h1>
 
-            <button className="btn btn-primary btn-lg me-3">
-              Hire Me
-            </button>
+              <h3 className="text-secondary mb-4">
+                Full Stack Web Developer
+              </h3>
 
-            <button className="btn btn-outline-dark btn-lg">
-              Download CV
-            </button>
+              <p className="lead text-muted">
+                Passionate about creating responsive, modern, and user-friendly
+                websites using <strong>HTML, CSS, JavaScript,</strong> and
+                <strong> React</strong>. I love transforming ideas into
+                interactive digital experiences.
+              </p>
+
+              <div className="mt-4">
+                <button className="btn btn-primary btn-lg px-4 me-3 rounded-pill shadow">
+                  Hire Me
+                </button>
+
+                <button className="btn btn-outline-primary btn-lg px-4 rounded-pill">
+                  Download CV
+                </button>
+              </div>
+
+            </div>
+
+            {/* Right Section */}
+            <div className="col-lg-6 text-center mt-5 mt-lg-0">
+
+              <img
+                src={myimg}
+                alt="Vartika Dwivedi"
+                className="rounded-circle shadow-lg img-fluid"
+                style={{
+                  width: "320px",
+                  height: "320px",
+                  objectFit: "cover",
+                  border: "8px solid white"
+                }}
+              />
+
+            </div>
+
           </div>
-
-          {/* Right Side */}
-          <div className="col-lg-6 text-center">
-            <img
-              src={myimg}
-              alt="Profile"
-              className="img-fluid rounded-circle"
-            />
-          </div>
-
         </div>
       </section>
     </>
