@@ -27,9 +27,9 @@ function Certificates() {
                 alt="IBM Certificate"
               />
               <div className="card-body">
-                <h5 className="card-title">IBM Deployment Professional</h5>
+                <h5 className="card-title">AI Powered Python Programming</h5>
                 <p className="card-text text-muted">
-                  IBM Certified Deployment Professional – Maximo Asset Management.
+                  Issued by Sipher Web Pvt. Ltd.
                 </p>
               </div>
             </div>
@@ -44,9 +44,9 @@ function Certificates() {
                 alt="Coursera Certificate"
               />
               <div className="card-body">
-                <h5 className="card-title">Cyber Threat Intelligence</h5>
+                <h5 className="card-title">GeeksforGeeks</h5>
                 <p className="card-text text-muted">
-                  IBM & Coursera Professional Certificate.
+                  Issued by Hela Labs.
                 </p>
               </div>
             </div>
@@ -61,9 +61,9 @@ function Certificates() {
                 alt="IBM Cloud Computing"
               />
               <div className="card-body">
-                <h5 className="card-title">IBM Cloud Computing</h5>
+                <h5 className="card-title">Google Cloud Study Jam 2025</h5>
                 <p className="card-text text-muted">
-                  IBM Skills Academy Cloud Computing Practitioner.
+                  Issued by Google Developer Groups(GDG).
                 </p>
               </div>
             </div>
@@ -78,9 +78,9 @@ function Certificates() {
                 alt="IBM Advanced Certified"
               />
               <div className="card-body">
-                <h5 className="card-title">IBM Advanced Certification</h5>
+                <h5 className="card-title">Data Structure Workshop</h5>
                 <p className="card-text text-muted">
-                  IBM Advanced Certified Professional.
+                  Issued by Ducat - The IT Training School.
                 </p>
               </div>
             </div>
