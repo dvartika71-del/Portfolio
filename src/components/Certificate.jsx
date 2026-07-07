@@ -1,7 +1,7 @@
-import certificate1 from "../assets/image/image17.png";
-import certificate2 from "../assets/image/image18.png";
-import certificate3 from "../assets/image/image19.png";
-import certificate4 from "../assets/image/image20.png";
+import certificate1 from "../assets/Image/image17.png";
+import certificate2 from "../assets/Image/image18.png";
+import certificate3 from "../assets/Image/image19.png";
+import certificate4 from "../assets/Image/image20.png";
 
 function Certificates() {
   return (
